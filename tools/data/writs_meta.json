@@ -1,0 +1,1361 @@
+{
+ "source": {
+  "quests": "https://legacyofwarcraft.com/db/forever/quests/crafting.html",
+  "items": "https://nether.wowhead.com/forever/tooltip/item/<id>",
+  "reputation": "https://legacyofwarcraft.com/db/forever/quest/<id>.html"
+ },
+ "generated": "2026-11-30",
+ "quests": {
+  "94281": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Advanced Target Dummy"
+  },
+  "94332": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Arcanite Skeleton Key"
+  },
+  "94249": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Azure Silk Hood"
+  },
+  "94245": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Barbaric Gloves"
+  },
+  "94236": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Big Bronze Bomb"
+  },
+  "94227": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Big Bronze Knife"
+  },
+  "94300": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Big Voodoo Mask"
+  },
+  "94301": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Big Voodoo Robe"
+  },
+  "94310": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Black Mageweave Vest"
+  },
+  "94272": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Blue Glittering Axe"
+  },
+  "94248": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Blue Overalls"
+  },
+  "94260": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Catseye Draught"
+  },
+  "94284": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Catseye Ultra Goggles"
+  },
+  "94357": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Cenarion Herb Bag"
+  },
+  "94348": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Chimeric Vest"
+  },
+  "94314": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Cindercloth Robe"
+  },
+  "94253": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Colorful Kilt"
+  },
+  "94292": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Comfortable Leather Hat"
+  },
+  "94237": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Crafted Solid Shot"
+  },
+  "94282": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Craftsman&#x27;s Monocle"
+  },
+  "94306": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Crimson Silk Robe"
+  },
+  "94291": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Dark Iron Bomb"
+  },
+  "94244": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Dark Leather Shoulders"
+  },
+  "94241": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Dark Leather Tunic"
+  },
+  "94330": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Darkrune Gauntlets"
+  },
+  "94324": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Distilled Firewater"
+  },
+  "94319": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Draught of Detect Demon"
+  },
+  "94219": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Draught of Water Breathing"
+  },
+  "94317": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Dreamless Sleep Potion"
+  },
+  "94294": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Dusky Bracers"
+  },
+  "94315": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Earthen Silk Belt"
+  },
+  "94333": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Ebon Shiv"
+  },
+  "94266": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Elixir of Agility"
+  },
+  "94218": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Elixir of Defense"
+  },
+  "94216": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Elixir of Lesser Agility"
+  },
+  "94004": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Elixir of Ogre&#x27;s Strength"
+  },
+  "94212": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Elixir of Wisdom"
+  },
+  "94308": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Enchanted Mageweave Pouch"
+  },
+  "94230": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Explosive Sheep"
+  },
+  "94356": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Felcloth Boots"
+  },
+  "94339": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Field Repair Bot 74A"
+  },
+  "94239": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Fine Leather Pants"
+  },
+  "94287": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Fire Goggles"
+  },
+  "94263": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Fire Protection Potion"
+  },
+  "94286": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Flash Bomb"
+  },
+  "94321": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Flask of Chromatic Resistance"
+  },
+  "94215": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Free Action Potion"
+  },
+  "94256": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Frost Protection Potion"
+  },
+  "94351": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Frostsaber Boots"
+  },
+  "94359": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Ghostweave Vest"
+  },
+  "94320": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Gift of Arthas"
+  },
+  "94337": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Gnomish Alarm-O-Bot"
+  },
+  "94235": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Gnomish Universal Remote"
+  },
+  "94338": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Goblin Jumper Cables XL"
+  },
+  "94283": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Goblin Land Mine"
+  },
+  "94265": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Goblin Rocket Fuel"
+  },
+  "94221": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Golden Rod"
+  },
+  "94274": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Golden Scale Coif"
+  },
+  "94278": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Golden Scale Gauntlets"
+  },
+  "94344": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Gordok Ogre Suit"
+  },
+  "94261": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Great Rage Potion"
+  },
+  "94254": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Greater Adept&#x27;s Robe"
+  },
+  "94318": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Greater Fire Protection Potion"
+  },
+  "94228": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Green Iron Boots"
+  },
+  "94226": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Green Iron Gauntlets"
+  },
+  "94335": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Green Lens"
+  },
+  "94293": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Guardian Cloak"
+  },
+  "94289": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Gyromatic Micro-Adjuster"
+  },
+  "94224": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Heavy Bronze Mace"
+  },
+  "94238": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Heavy Leather Ball"
+  },
+  "94279": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Heavy Mithril Axe"
+  },
+  "94243": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Heavy Quiver"
+  },
+  "94349": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Heavy Scorpid Helm"
+  },
+  "94240": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Herbalist&#x27;s Gloves"
+  },
+  "94331": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Huge Thorium Battleaxe"
+  },
+  "94329": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Imperial Plate Chest"
+  },
+  "94269": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Inlaid Mithril Cylinder"
+  },
+  "94222": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Iridescent Hammer"
+  },
+  "94257": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Lesser Invisibility Potion"
+  },
+  "94213": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Lesser Mana Potion"
+  },
+  "94258": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Lesser Stoneshield Potion"
+  },
+  "94217": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Lesser Troll&#x27;s Blood Elixir"
+  },
+  "94247": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Lesser Wizard&#x27;s Robe"
+  },
+  "94336": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Lifelike Mechanical Toad"
+  },
+  "94322": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Limited Invulnerability Potion"
+  },
+  "94304": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Mageweave Bag"
+  },
+  "94323": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Major Rejuvenation Potion"
+  },
+  "94262": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Mana Potion"
+  },
+  "94334": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Masterwork Target Dummy"
+  },
+  "94280": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Mechanical Dragonling"
+  },
+  "94290": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Mechanical Repair Kit"
+  },
+  "94232": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Minor Recombobulator"
+  },
+  "94288": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Mithril Frag Bomb"
+  },
+  "94328": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Mithril Spurs"
+  },
+  "94231": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Moonsight Rifle"
+  },
+  "94273": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Moonsteel Broadsword"
+  },
+  "94259": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Nature Protection Potion"
+  },
+  "94299": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Nightscape Shoulders"
+  },
+  "94312": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Orange Martial Shirt"
+  },
+  "94327": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Orcish War Leggings"
+  },
+  "94271": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Ornate Mithril Shoulders"
+  },
+  "94229": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Ornate Spyglass"
+  },
+  "94220": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Pearl-Handled Dagger"
+  },
+  "94251": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Phoenix Pants"
+  },
+  "94242": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Pilferer&#x27;s Gloves"
+  },
+  "94316": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Potion of Demonslaying"
+  },
+  "94233": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Practice Lock"
+  },
+  "94297": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Quickdraw Quiver"
+  },
+  "94326": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Radiant Belt"
+  },
+  "94325": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Radiant Circlet"
+  },
+  "94311": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Red Mageweave Pants"
+  },
+  "94246": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Red Whelp Gloves"
+  },
+  "94252": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Red Woolen Boots"
+  },
+  "94225": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Rough Bronze Leggings"
+  },
+  "94353": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Runecloth Bag"
+  },
+  "94354": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Runecloth Boots"
+  },
+  "94350": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Runic Leather Bracers"
+  },
+  "94346": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Runic Leather Headband"
+  },
+  "94234": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Shadow Goggles"
+  },
+  "94264": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Shadow Oil"
+  },
+  "94214": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Shadow Protection Potion"
+  },
+  "94305": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Shadoweave Gloves"
+  },
+  "94358": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Shadoweave Mask"
+  },
+  "94307": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Shadoweave Robe"
+  },
+  "94223": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Silver Skeleton Key"
+  },
+  "94250": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Small Silk Pack"
+  },
+  "94341": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Sniper Scope"
+  },
+  "94275": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Solid Sharpening Stone"
+  },
+  "94360": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Soul Pouch"
+  },
+  "94255": {
+   "rep": {
+    "Azeroth Commerce Authority": 75,
+    "Durotar Supply and Logistics": 75
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Spider Silk Slippers"
+  },
+  "94309": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Star Belt"
+  },
+  "94268": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Steel Plate Helm"
+  },
+  "94270": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Steel Weapon Chain"
+  },
+  "94298": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Swift Boots"
+  },
+  "94303": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Thick Leather Ammo Pouch"
+  },
+  "94342": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Tranquil Mechanical Yeti"
+  },
+  "94277": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Truesilver Rod"
+  },
+  "94340": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Truesilver Transformer"
+  },
+  "94302": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Turtle Scale Breastplate"
+  },
+  "94355": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Tuxedo Jacket"
+  },
+  "94285": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Unstable Trigger"
+  },
+  "94345": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Volcanic Breastplate"
+  },
+  "94313": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: White Bandit Mask"
+  },
+  "94347": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Wicked Leather Bracers"
+  },
+  "94343": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Wicked Leather Pants"
+  },
+  "94276": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Wicked Mithril Blade"
+  },
+  "94295": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Wild Leather Helmet"
+  },
+  "94296": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Wild Leather Shoulders"
+  },
+  "94267": {
+   "rep": {
+    "Azeroth Commerce Authority": 125,
+    "Durotar Supply and Logistics": 125
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Wildvine Potion"
+  },
+  "94352": {
+   "rep": {
+    "Azeroth Commerce Authority": 200,
+    "Durotar Supply and Logistics": 200
+   },
+   "requires": [],
+   "level": null,
+   "title": "Craftsman&#x27;s Writ: Wizardweave Turban"
+  }
+ },
+ "items": {}
+}

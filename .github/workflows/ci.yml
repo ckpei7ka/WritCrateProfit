@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate Forever addon
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: TOC, Lua 5.1 and file checks
+        run: python tools/validate.py
+      - name: Package smoke test
+        run: python tools/package.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ github.event.repository.name }}-zip
+          path: dist/*.zip
+          if-no-files-found: error
+
+  # Advisory by design: luacheck warnings are annotated on the run but never
+  # fail it. Only genuine luacheck errors — syntax errors, invalid inline
+  # options, a broken config — fail this job.
+  lint:
+    name: luacheck (advisory)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lua 5.1 and luacheck
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lua5.1 luarocks
+          sudo luarocks install luacheck
+      - name: Lint
+        shell: bash
+        run: |
+          set +e
+          luacheck . --no-color --codes
+          status=$?
+          set -e
+          # 0 = clean, 1 = warnings only (advisory), 2+ = syntax/config errors.
+          if [ "$status" -eq 1 ]; then
+            echo "::warning::luacheck reported warnings (advisory, the job stays green)"
+            exit 0
+          fi
+          exit "$status"

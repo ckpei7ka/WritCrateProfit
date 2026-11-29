@@ -1,0 +1,29 @@
+name: Release
+
+# Tags are versions: 1.2.0, 1.2.1, 2.0.0. The tag must match the TOC ## Version.
+on:
+  push:
+    tags: ["*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Package and publish
+    runs-on: ubuntu-latest
+    env:
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      WAGO_API_TOKEN: ${{ secrets.WAGO_API_TOKEN }}
+      GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # BigWigsMods/packager >= 2.6.0 understands Forever (Interface 16xxx).
+      # Pin 2.7.0: it allows 16001 in Mainline TOC files (issue #204).
+      # -g 1.60.1 forces the Forever game version when the TOC lists several.
+      - uses: BigWigsMods/packager@v2.7.0
+        with:
+          args: -g 1.60.1  

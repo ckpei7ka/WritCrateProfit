@@ -1,0 +1,752 @@
+{
+ "264011": {
+  "name": "Craftsman's Writ: Elixir of Ogre's Strength",
+  "quest": 94004,
+  "tier": "journeyman"
+ },
+ "264012": {
+  "name": "Craftsman's Writ: Elixir of Wisdom",
+  "quest": 94212,
+  "tier": "journeyman"
+ },
+ "264013": {
+  "name": "Craftsman's Writ: Lesser Mana Potion",
+  "quest": 94213,
+  "tier": "journeyman"
+ },
+ "264014": {
+  "name": "Craftsman's Writ: Shadow Protection Potion",
+  "quest": 94214,
+  "tier": "journeyman"
+ },
+ "264015": {
+  "name": "Craftsman's Writ: Free Action Potion",
+  "quest": 94215,
+  "tier": "journeyman"
+ },
+ "264016": {
+  "name": "Craftsman's Writ: Elixir of Lesser Agility",
+  "quest": 94216,
+  "tier": "journeyman"
+ },
+ "264017": {
+  "name": "Craftsman's Writ: Lesser Troll's Blood Elixir",
+  "quest": 94217,
+  "tier": "journeyman"
+ },
+ "264018": {
+  "name": "Craftsman's Writ: Elixir of Defense",
+  "quest": 94218,
+  "tier": "journeyman"
+ },
+ "264019": {
+  "name": "Craftsman's Writ: Draught of Water Breathing",
+  "quest": 94219,
+  "tier": "journeyman"
+ },
+ "264020": {
+  "name": "Craftsman's Writ: Pearl-Handled Dagger",
+  "quest": 94220,
+  "tier": "journeyman"
+ },
+ "264021": {
+  "name": "Craftsman's Writ: Golden Rod",
+  "quest": 94221,
+  "tier": "journeyman"
+ },
+ "264022": {
+  "name": "Craftsman's Writ: Iridescent Hammer",
+  "quest": 94222,
+  "tier": "journeyman"
+ },
+ "264023": {
+  "name": "Craftsman's Writ: Silver Skeleton Key",
+  "quest": 94223,
+  "tier": "journeyman"
+ },
+ "264024": {
+  "name": "Craftsman's Writ: Heavy Bronze Mace",
+  "quest": 94224,
+  "tier": "journeyman"
+ },
+ "264025": {
+  "name": "Craftsman's Writ: Rough Bronze Leggings",
+  "quest": 94225,
+  "tier": "journeyman"
+ },
+ "264026": {
+  "name": "Craftsman's Writ: Green Iron Gauntlets",
+  "quest": 94226,
+  "tier": "journeyman"
+ },
+ "264027": {
+  "name": "Craftsman's Writ: Big Bronze Knife",
+  "quest": 94227,
+  "tier": "journeyman"
+ },
+ "264028": {
+  "name": "Craftsman's Writ: Green Iron Boots",
+  "quest": 94228,
+  "tier": "journeyman"
+ },
+ "264029": {
+  "name": "Craftsman's Writ: Ornate Spyglass",
+  "quest": 94229,
+  "tier": "journeyman"
+ },
+ "264030": {
+  "name": "Craftsman's Writ: Explosive Sheep",
+  "quest": 94230,
+  "tier": "journeyman"
+ },
+ "264031": {
+  "name": "Craftsman's Writ: Moonsight Rifle",
+  "quest": 94231,
+  "tier": "journeyman"
+ },
+ "264032": {
+  "name": "Craftsman's Writ: Minor Recombobulator",
+  "quest": 94232,
+  "tier": "journeyman"
+ },
+ "264033": {
+  "name": "Craftsman's Writ: Practice Lock",
+  "quest": 94233,
+  "tier": "journeyman"
+ },
+ "264034": {
+  "name": "Craftsman's Writ: Shadow Goggles",
+  "quest": 94234,
+  "tier": "journeyman"
+ },
+ "264035": {
+  "name": "Craftsman's Writ: Gnomish Universal Remote",
+  "quest": 94235,
+  "tier": "journeyman"
+ },
+ "264036": {
+  "name": "Craftsman's Writ: Big Bronze Bomb",
+  "quest": 94236,
+  "tier": "journeyman"
+ },
+ "264037": {
+  "name": "Craftsman's Writ: Crafted Solid Shot",
+  "quest": 94237,
+  "tier": "journeyman"
+ },
+ "264038": {
+  "name": "Craftsman's Writ: Heavy Leather Ball",
+  "quest": 94238,
+  "tier": "journeyman"
+ },
+ "264039": {
+  "name": "Craftsman's Writ: Fine Leather Pants",
+  "quest": 94239,
+  "tier": "journeyman"
+ },
+ "264040": {
+  "name": "Craftsman's Writ: Herbalist's Gloves",
+  "quest": 94240,
+  "tier": "journeyman"
+ },
+ "264041": {
+  "name": "Craftsman's Writ: Dark Leather Tunic",
+  "quest": 94241,
+  "tier": "journeyman"
+ },
+ "264042": {
+  "name": "Craftsman's Writ: Pilferer's Gloves",
+  "quest": 94242,
+  "tier": "journeyman"
+ },
+ "264043": {
+  "name": "Craftsman's Writ: Heavy Quiver",
+  "quest": 94243,
+  "tier": "journeyman"
+ },
+ "264044": {
+  "name": "Craftsman's Writ: Dark Leather Shoulders",
+  "quest": 94244,
+  "tier": "journeyman"
+ },
+ "264045": {
+  "name": "Craftsman's Writ: Barbaric Gloves",
+  "quest": 94245,
+  "tier": "journeyman"
+ },
+ "264046": {
+  "name": "Craftsman's Writ: Red Whelp Gloves",
+  "quest": 94246,
+  "tier": "journeyman"
+ },
+ "264047": {
+  "name": "Craftsman's Writ: Lesser Wizard's Robe",
+  "quest": 94247,
+  "tier": "journeyman"
+ },
+ "264048": {
+  "name": "Craftsman's Writ: Blue Overalls",
+  "quest": 94248,
+  "tier": "journeyman"
+ },
+ "264049": {
+  "name": "Craftsman's Writ: Azure Silk Hood",
+  "quest": 94249,
+  "tier": "journeyman"
+ },
+ "264050": {
+  "name": "Craftsman's Writ: Small Silk Pack",
+  "quest": 94250,
+  "tier": "journeyman"
+ },
+ "264051": {
+  "name": "Craftsman's Writ: Phoenix Pants",
+  "quest": 94251,
+  "tier": "journeyman"
+ },
+ "264052": {
+  "name": "Craftsman's Writ: Red Woolen Boots",
+  "quest": 94252,
+  "tier": "journeyman"
+ },
+ "264053": {
+  "name": "Craftsman's Writ: Colorful Kilt",
+  "quest": 94253,
+  "tier": "journeyman"
+ },
+ "264054": {
+  "name": "Craftsman's Writ: Greater Adept's Robe",
+  "quest": 94254,
+  "tier": "journeyman"
+ },
+ "264055": {
+  "name": "Craftsman's Writ: Spider Silk Slippers",
+  "quest": 94255,
+  "tier": "journeyman"
+ },
+ "264056": {
+  "name": "Craftsman's Writ: Frost Protection Potion",
+  "quest": 94256,
+  "tier": "expert"
+ },
+ "264057": {
+  "name": "Craftsman's Writ: Lesser Invisibility Potion",
+  "quest": 94257,
+  "tier": "expert"
+ },
+ "264058": {
+  "name": "Craftsman's Writ: Lesser Stoneshield Potion",
+  "quest": 94258,
+  "tier": "expert"
+ },
+ "264059": {
+  "name": "Craftsman's Writ: Nature Protection Potion",
+  "quest": 94259,
+  "tier": "expert"
+ },
+ "264060": {
+  "name": "Craftsman's Writ: Catseye Draught",
+  "quest": 94260,
+  "tier": "expert"
+ },
+ "264061": {
+  "name": "Craftsman's Writ: Great Rage Potion",
+  "quest": 94261,
+  "tier": "expert"
+ },
+ "264062": {
+  "name": "Craftsman's Writ: Mana Potion",
+  "quest": 94262,
+  "tier": "expert"
+ },
+ "264063": {
+  "name": "Craftsman's Writ: Fire Protection Potion",
+  "quest": 94263,
+  "tier": "expert"
+ },
+ "264064": {
+  "name": "Craftsman's Writ: Shadow Oil",
+  "quest": 94264,
+  "tier": "expert"
+ },
+ "264065": {
+  "name": "Craftsman's Writ: Goblin Rocket Fuel",
+  "quest": 94265,
+  "tier": "expert"
+ },
+ "264066": {
+  "name": "Craftsman's Writ: Elixir of Agility",
+  "quest": 94266,
+  "tier": "expert"
+ },
+ "264067": {
+  "name": "Craftsman's Writ: Wildvine Potion",
+  "quest": 94267,
+  "tier": "expert"
+ },
+ "264068": {
+  "name": "Craftsman's Writ: Steel Plate Helm",
+  "quest": 94268,
+  "tier": "expert"
+ },
+ "264069": {
+  "name": "Craftsman's Writ: Inlaid Mithril Cylinder",
+  "quest": 94269,
+  "tier": "expert"
+ },
+ "264070": {
+  "name": "Craftsman's Writ: Steel Weapon Chain",
+  "quest": 94270,
+  "tier": "expert"
+ },
+ "264071": {
+  "name": "Craftsman's Writ: Ornate Mithril Shoulders",
+  "quest": 94271,
+  "tier": "expert"
+ },
+ "264072": {
+  "name": "Craftsman's Writ: Blue Glittering Axe",
+  "quest": 94272,
+  "tier": "expert"
+ },
+ "264073": {
+  "name": "Craftsman's Writ: Moonsteel Broadsword",
+  "quest": 94273,
+  "tier": "expert"
+ },
+ "264074": {
+  "name": "Craftsman's Writ: Golden Scale Coif",
+  "quest": 94274,
+  "tier": "expert"
+ },
+ "264075": {
+  "name": "Craftsman's Writ: Solid Sharpening Stone",
+  "quest": 94275,
+  "tier": "expert"
+ },
+ "264076": {
+  "name": "Craftsman's Writ: Wicked Mithril Blade",
+  "quest": 94276,
+  "tier": "expert"
+ },
+ "264077": {
+  "name": "Craftsman's Writ: Truesilver Rod",
+  "quest": 94277,
+  "tier": "expert"
+ },
+ "264078": {
+  "name": "Craftsman's Writ: Golden Scale Gauntlets",
+  "quest": 94278,
+  "tier": "expert"
+ },
+ "264079": {
+  "name": "Craftsman's Writ: Heavy Mithril Axe",
+  "quest": 94279,
+  "tier": "expert"
+ },
+ "264080": {
+  "name": "Craftsman's Writ: Mechanical Dragonling",
+  "quest": 94280,
+  "tier": "expert"
+ },
+ "264081": {
+  "name": "Craftsman's Writ: Advanced Target Dummy",
+  "quest": 94281,
+  "tier": "expert"
+ },
+ "264082": {
+  "name": "Craftsman's Writ: Craftsman's Monocle",
+  "quest": 94282,
+  "tier": "expert"
+ },
+ "264083": {
+  "name": "Craftsman's Writ: Goblin Land Mine",
+  "quest": 94283,
+  "tier": "expert"
+ },
+ "264084": {
+  "name": "Craftsman's Writ: Catseye Ultra Goggles",
+  "quest": 94284,
+  "tier": "expert"
+ },
+ "264085": {
+  "name": "Craftsman's Writ: Unstable Trigger",
+  "quest": 94285,
+  "tier": "expert"
+ },
+ "264086": {
+  "name": "Craftsman's Writ: Flash Bomb",
+  "quest": 94286,
+  "tier": "expert"
+ },
+ "264087": {
+  "name": "Craftsman's Writ: Fire Goggles",
+  "quest": 94287,
+  "tier": "expert"
+ },
+ "264088": {
+  "name": "Craftsman's Writ: Mithril Frag Bomb",
+  "quest": 94288,
+  "tier": "expert"
+ },
+ "264089": {
+  "name": "Craftsman's Writ: Gyromatic Micro-Adjuster",
+  "quest": 94289,
+  "tier": "expert"
+ },
+ "264090": {
+  "name": "Craftsman's Writ: Mechanical Repair Kit",
+  "quest": 94290,
+  "tier": "expert"
+ },
+ "264091": {
+  "name": "Craftsman's Writ: Dark Iron Bomb",
+  "quest": 94291,
+  "tier": "expert"
+ },
+ "264092": {
+  "name": "Craftsman's Writ: Comfortable Leather Hat",
+  "quest": 94292,
+  "tier": "expert"
+ },
+ "264093": {
+  "name": "Craftsman's Writ: Guardian Cloak",
+  "quest": 94293,
+  "tier": "expert"
+ },
+ "264094": {
+  "name": "Craftsman's Writ: Dusky Bracers",
+  "quest": 94294,
+  "tier": "expert"
+ },
+ "264095": {
+  "name": "Craftsman's Writ: Wild Leather Helmet",
+  "quest": 94295,
+  "tier": "expert"
+ },
+ "264096": {
+  "name": "Craftsman's Writ: Wild Leather Shoulders",
+  "quest": 94296,
+  "tier": "expert"
+ },
+ "264097": {
+  "name": "Craftsman's Writ: Quickdraw Quiver",
+  "quest": 94297,
+  "tier": "expert"
+ },
+ "264098": {
+  "name": "Craftsman's Writ: Swift Boots",
+  "quest": 94298,
+  "tier": "expert"
+ },
+ "264099": {
+  "name": "Craftsman's Writ: Nightscape Shoulders",
+  "quest": 94299,
+  "tier": "expert"
+ },
+ "264100": {
+  "name": "Craftsman's Writ: Big Voodoo Mask",
+  "quest": 94300,
+  "tier": "expert"
+ },
+ "264101": {
+  "name": "Craftsman's Writ: Big Voodoo Robe",
+  "quest": 94301,
+  "tier": "expert"
+ },
+ "264102": {
+  "name": "Craftsman's Writ: Turtle Scale Breastplate",
+  "quest": 94302,
+  "tier": "expert"
+ },
+ "264103": {
+  "name": "Craftsman's Writ: Thick Leather Ammo Pouch",
+  "quest": 94303,
+  "tier": "expert"
+ },
+ "264104": {
+  "name": "Craftsman's Writ: Mageweave Bag",
+  "quest": 94304,
+  "tier": "expert"
+ },
+ "264105": {
+  "name": "Craftsman's Writ: Shadoweave Gloves",
+  "quest": 94305,
+  "tier": "expert"
+ },
+ "264106": {
+  "name": "Craftsman's Writ: Crimson Silk Robe",
+  "quest": 94306,
+  "tier": "expert"
+ },
+ "264107": {
+  "name": "Craftsman's Writ: Shadoweave Robe",
+  "quest": 94307,
+  "tier": "expert"
+ },
+ "264108": {
+  "name": "Craftsman's Writ: Enchanted Mageweave Pouch",
+  "quest": 94308,
+  "tier": "expert"
+ },
+ "264109": {
+  "name": "Craftsman's Writ: Star Belt",
+  "quest": 94309,
+  "tier": "expert"
+ },
+ "264110": {
+  "name": "Craftsman's Writ: Black Mageweave Vest",
+  "quest": 94310,
+  "tier": "expert"
+ },
+ "264111": {
+  "name": "Craftsman's Writ: Red Mageweave Pants",
+  "quest": 94311,
+  "tier": "expert"
+ },
+ "264112": {
+  "name": "Craftsman's Writ: Orange Martial Shirt",
+  "quest": 94312,
+  "tier": "expert"
+ },
+ "264113": {
+  "name": "Craftsman's Writ: White Bandit Mask",
+  "quest": 94313,
+  "tier": "expert"
+ },
+ "264114": {
+  "name": "Craftsman's Writ: Cindercloth Robe",
+  "quest": 94314,
+  "tier": "expert"
+ },
+ "264115": {
+  "name": "Craftsman's Writ: Earthen Silk Belt",
+  "quest": 94315,
+  "tier": "expert"
+ },
+ "264116": {
+  "name": "Craftsman's Writ: Potion of Demonslaying",
+  "quest": 94316,
+  "tier": "artisan"
+ },
+ "264117": {
+  "name": "Craftsman's Writ: Dreamless Sleep Potion",
+  "quest": 94317,
+  "tier": "artisan"
+ },
+ "264118": {
+  "name": "Craftsman's Writ: Greater Fire Protection Potion",
+  "quest": 94318,
+  "tier": "artisan"
+ },
+ "264119": {
+  "name": "Craftsman's Writ: Draught of Detect Demon",
+  "quest": 94319,
+  "tier": "artisan"
+ },
+ "264120": {
+  "name": "Craftsman's Writ: Gift of Arthas",
+  "quest": 94320,
+  "tier": "artisan"
+ },
+ "264121": {
+  "name": "Craftsman's Writ: Flask of Chromatic Resistance",
+  "quest": 94321,
+  "tier": "artisan"
+ },
+ "264122": {
+  "name": "Craftsman's Writ: Limited Invulnerability Potion",
+  "quest": 94322,
+  "tier": "artisan"
+ },
+ "264123": {
+  "name": "Craftsman's Writ: Major Rejuvenation Potion",
+  "quest": 94323,
+  "tier": "artisan"
+ },
+ "264124": {
+  "name": "Craftsman's Writ: Distilled Firewater",
+  "quest": 94324,
+  "tier": "artisan"
+ },
+ "264125": {
+  "name": "Craftsman's Writ: Radiant Circlet",
+  "quest": 94325,
+  "tier": "artisan"
+ },
+ "264126": {
+  "name": "Craftsman's Writ: Radiant Belt",
+  "quest": 94326,
+  "tier": "artisan"
+ },
+ "264127": {
+  "name": "Craftsman's Writ: Orcish War Leggings",
+  "quest": 94327,
+  "tier": "artisan"
+ },
+ "264128": {
+  "name": "Craftsman's Writ: Mithril Spurs",
+  "quest": 94328,
+  "tier": "artisan"
+ },
+ "264129": {
+  "name": "Craftsman's Writ: Imperial Plate Chest",
+  "quest": 94329,
+  "tier": "artisan"
+ },
+ "264130": {
+  "name": "Craftsman's Writ: Darkrune Gauntlets",
+  "quest": 94330,
+  "tier": "artisan"
+ },
+ "264131": {
+  "name": "Craftsman's Writ: Huge Thorium Battleaxe",
+  "quest": 94331,
+  "tier": "artisan"
+ },
+ "264132": {
+  "name": "Craftsman's Writ: Arcanite Skeleton Key",
+  "quest": 94332,
+  "tier": "artisan"
+ },
+ "264133": {
+  "name": "Craftsman's Writ: Ebon Shiv",
+  "quest": 94333,
+  "tier": "artisan"
+ },
+ "264134": {
+  "name": "Craftsman's Writ: Masterwork Target Dummy",
+  "quest": 94334,
+  "tier": "artisan"
+ },
+ "264135": {
+  "name": "Craftsman's Writ: Green Lens",
+  "quest": 94335,
+  "tier": "artisan"
+ },
+ "264136": {
+  "name": "Craftsman's Writ: Lifelike Mechanical Toad",
+  "quest": 94336,
+  "tier": "artisan"
+ },
+ "264137": {
+  "name": "Craftsman's Writ: Gnomish Alarm-O-Bot",
+  "quest": 94337,
+  "tier": "artisan"
+ },
+ "264138": {
+  "name": "Craftsman's Writ: Goblin Jumper Cables XL",
+  "quest": 94338,
+  "tier": "artisan"
+ },
+ "264139": {
+  "name": "Craftsman's Writ: Field Repair Bot 74A",
+  "quest": 94339,
+  "tier": "artisan"
+ },
+ "264140": {
+  "name": "Craftsman's Writ: Truesilver Transformer",
+  "quest": 94340,
+  "tier": "artisan"
+ },
+ "264141": {
+  "name": "Craftsman's Writ: Sniper Scope",
+  "quest": 94341,
+  "tier": "artisan"
+ },
+ "264142": {
+  "name": "Craftsman's Writ: Tranquil Mechanical Yeti",
+  "quest": 94342,
+  "tier": "artisan"
+ },
+ "264143": {
+  "name": "Craftsman's Writ: Wicked Leather Pants",
+  "quest": 94343,
+  "tier": "artisan"
+ },
+ "264144": {
+  "name": "Craftsman's Writ: Gordok Ogre Suit",
+  "quest": 94344,
+  "tier": "artisan"
+ },
+ "264145": {
+  "name": "Craftsman's Writ: Volcanic Breastplate",
+  "quest": 94345,
+  "tier": "artisan"
+ },
+ "264146": {
+  "name": "Craftsman's Writ: Runic Leather Headband",
+  "quest": 94346,
+  "tier": "artisan"
+ },
+ "264147": {
+  "name": "Craftsman's Writ: Wicked Leather Bracers",
+  "quest": 94347,
+  "tier": "artisan"
+ },
+ "264148": {
+  "name": "Craftsman's Writ: Chimeric Vest",
+  "quest": 94348,
+  "tier": "artisan"
+ },
+ "264149": {
+  "name": "Craftsman's Writ: Heavy Scorpid Helm",
+  "quest": 94349,
+  "tier": "artisan"
+ },
+ "264150": {
+  "name": "Craftsman's Writ: Runic Leather Bracers",
+  "quest": 94350,
+  "tier": "artisan"
+ },
+ "264151": {
+  "name": "Craftsman's Writ: Frostsaber Boots",
+  "quest": 94351,
+  "tier": "artisan"
+ },
+ "264152": {
+  "name": "Craftsman's Writ: Wizardweave Turban",
+  "quest": 94352,
+  "tier": "artisan"
+ },
+ "264153": {
+  "name": "Craftsman's Writ: Runecloth Bag",
+  "quest": 94353,
+  "tier": "artisan"
+ },
+ "264154": {
+  "name": "Craftsman's Writ: Runecloth Boots",
+  "quest": 94354,
+  "tier": "artisan"
+ },
+ "264155": {
+  "name": "Craftsman's Writ: Tuxedo Jacket",
+  "quest": 94355,
+  "tier": "artisan"
+ },
+ "264156": {
+  "name": "Craftsman's Writ: Felcloth Boots",
+  "quest": 94356,
+  "tier": "artisan"
+ },
+ "264157": {
+  "name": "Craftsman's Writ: Cenarion Herb Bag",
+  "quest": 94357,
+  "tier": "artisan"
+ },
+ "264158": {
+  "name": "Craftsman's Writ: Shadoweave Mask",
+  "quest": 94358,
+  "tier": "artisan"
+ },
+ "264159": {
+  "name": "Craftsman's Writ: Ghostweave Vest",
+  "quest": 94359,
+  "tier": "artisan"
+ },
+ "264160": {
+  "name": "Craftsman's Writ: Soul Pouch",
+  "quest": 94360,
+  "tier": "artisan"
+ }
+}

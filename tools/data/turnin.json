@@ -1,0 +1,1122 @@
+{
+ "professions": {
+  "264011": "alchemy",
+  "264012": "alchemy",
+  "264013": "alchemy",
+  "264014": "alchemy",
+  "264015": "alchemy",
+  "264016": "alchemy",
+  "264017": "alchemy",
+  "264018": "alchemy",
+  "264019": "alchemy",
+  "264020": "blacksmithing",
+  "264021": "blacksmithing",
+  "264022": "blacksmithing",
+  "264023": "blacksmithing",
+  "264024": "blacksmithing",
+  "264025": "blacksmithing",
+  "264026": "blacksmithing",
+  "264027": "blacksmithing",
+  "264028": "blacksmithing",
+  "264029": "engineering",
+  "264030": "engineering",
+  "264031": "engineering",
+  "264032": "engineering",
+  "264033": "engineering",
+  "264034": "engineering",
+  "264035": "engineering",
+  "264036": "engineering",
+  "264037": "engineering",
+  "264038": "leatherworking",
+  "264039": "leatherworking",
+  "264040": "leatherworking",
+  "264041": "leatherworking",
+  "264042": "leatherworking",
+  "264043": "leatherworking",
+  "264044": "leatherworking",
+  "264045": "leatherworking",
+  "264046": "leatherworking",
+  "264047": "tailoring",
+  "264048": "tailoring",
+  "264049": "tailoring",
+  "264050": "tailoring",
+  "264051": "tailoring",
+  "264052": "tailoring",
+  "264053": "tailoring",
+  "264054": "tailoring",
+  "264055": "tailoring",
+  "264056": "alchemy",
+  "264057": "alchemy",
+  "264058": "alchemy",
+  "264059": "alchemy",
+  "264060": "alchemy",
+  "264061": "alchemy",
+  "264062": "alchemy",
+  "264063": "alchemy",
+  "264064": "alchemy",
+  "264065": "alchemy",
+  "264066": "alchemy",
+  "264067": "alchemy",
+  "264068": "blacksmithing",
+  "264069": "blacksmithing",
+  "264070": "blacksmithing",
+  "264071": "blacksmithing",
+  "264072": "blacksmithing",
+  "264073": "blacksmithing",
+  "264074": "blacksmithing",
+  "264075": "blacksmithing",
+  "264076": "blacksmithing",
+  "264077": "blacksmithing",
+  "264078": "blacksmithing",
+  "264079": "blacksmithing",
+  "264080": "engineering",
+  "264081": "engineering",
+  "264082": "engineering",
+  "264083": "engineering",
+  "264084": "engineering",
+  "264085": "engineering",
+  "264086": "engineering",
+  "264087": "engineering",
+  "264088": "engineering",
+  "264089": "engineering",
+  "264090": "engineering",
+  "264091": "engineering",
+  "264092": "leatherworking",
+  "264093": "leatherworking",
+  "264094": "leatherworking",
+  "264095": "leatherworking",
+  "264096": "leatherworking",
+  "264097": "leatherworking",
+  "264098": "leatherworking",
+  "264099": "leatherworking",
+  "264100": "leatherworking",
+  "264101": "leatherworking",
+  "264102": "leatherworking",
+  "264103": "leatherworking",
+  "264104": "tailoring",
+  "264105": "tailoring",
+  "264106": "tailoring",
+  "264107": "tailoring",
+  "264108": "tailoring",
+  "264109": "tailoring",
+  "264110": "tailoring",
+  "264111": "tailoring",
+  "264112": "tailoring",
+  "264113": "tailoring",
+  "264114": "tailoring",
+  "264115": "tailoring",
+  "264116": "alchemy",
+  "264117": "alchemy",
+  "264118": "alchemy",
+  "264119": "alchemy",
+  "264120": "alchemy",
+  "264121": "alchemy",
+  "264122": "alchemy",
+  "264123": "alchemy",
+  "264124": "alchemy",
+  "264125": "blacksmithing",
+  "264126": "blacksmithing",
+  "264127": "blacksmithing",
+  "264128": "blacksmithing",
+  "264129": "blacksmithing",
+  "264130": "blacksmithing",
+  "264131": "blacksmithing",
+  "264132": "blacksmithing",
+  "264133": "blacksmithing",
+  "264134": "engineering",
+  "264135": "engineering",
+  "264136": "engineering",
+  "264137": "engineering",
+  "264138": "engineering",
+  "264139": "engineering",
+  "264140": "engineering",
+  "264141": "engineering",
+  "264142": "engineering",
+  "264143": "leatherworking",
+  "264144": "leatherworking",
+  "264145": "leatherworking",
+  "264146": "leatherworking",
+  "264147": "leatherworking",
+  "264148": "leatherworking",
+  "264149": "leatherworking",
+  "264150": "leatherworking",
+  "264151": "leatherworking",
+  "264152": "tailoring",
+  "264153": "tailoring",
+  "264154": "tailoring",
+  "264155": "tailoring",
+  "264156": "tailoring",
+  "264157": "tailoring",
+  "264158": "tailoring",
+  "264159": "tailoring",
+  "264160": "tailoring"
+ },
+ "turnin": {
+  "264011": {
+   "npcEn": "Sos'mol",
+   "npcRu": null,
+   "zoneEn": "Alterac Mountains",
+   "zoneRu": null,
+   "coords": "38.4, 61.2"
+  },
+  "264012": {
+   "npcEn": "Muggol Breezebeard",
+   "npcRu": "Муггол Ветробород",
+   "zoneEn": "Arathi Highlands",
+   "zoneRu": "Нагорье Арати",
+   "coords": "48.4, 55.8"
+  },
+  "264013": {
+   "npcEn": "Ash'alari",
+   "npcRu": null,
+   "zoneEn": "Ashenvale",
+   "zoneRu": null,
+   "coords": "60.2, 72.4"
+  },
+  "264014": {
+   "npcEn": "Kzixx",
+   "npcRu": "Кзикс",
+   "zoneEn": "Duskwood",
+   "zoneRu": "Сумеречный лес",
+   "coords": "81.4, 19.8"
+  },
+  "264015": {
+   "npcEn": "Webbed Mudsnout Gnoll",
+   "npcRu": null,
+   "zoneEn": "Hillsbrad Foothills",
+   "zoneRu": null,
+   "coords": "62.4, 69.0"
+  },
+  "264016": {
+   "npcEn": "Ziz Fizziks",
+   "npcRu": "Зиз Физзикс",
+   "zoneEn": "Stonetalon Mountains",
+   "zoneRu": "Когтистые горы",
+   "coords": "59.0, 62.4"
+  },
+  "264017": {
+   "npcEn": "Short John Mithril",
+   "npcRu": "Коротышка Джон Мифрил",
+   "zoneEn": "Stranglethorn Vale",
+   "zoneRu": "Тернистая долина",
+   "coords": "29.4, 47.4"
+  },
+  "264018": {
+   "npcEn": "Rizzle Brassbolts",
+   "npcRu": "Риззл Медноштиф",
+   "zoneEn": "Thousand Needles",
+   "zoneRu": "Тысяча Игл",
+   "coords": "77.2, 77.4"
+  },
+  "264019": {
+   "npcEn": "Kixxle",
+   "npcRu": "Киккль",
+   "zoneEn": "Wetlands",
+   "zoneRu": "Болотина",
+   "coords": "50.2, 37.8"
+  },
+  "264020": {
+   "npcEn": "Alan Sneeks",
+   "npcRu": "Алан Хитр",
+   "zoneEn": "Alterac Mountains",
+   "zoneRu": "Альтеракские горы",
+   "coords": "30.4, 61.0"
+  },
+  "264021": {
+   "npcEn": "Muggol Breezebeard",
+   "npcRu": "Муггол Ветробород",
+   "zoneEn": "Arathi Highlands",
+   "zoneRu": "Нагорье Арати",
+   "coords": "48.4, 55.8"
+  },
+  "264022": {
+   "npcEn": "Cowardly Peon",
+   "npcRu": "Трусливый батрак",
+   "zoneEn": "Ashenvale",
+   "zoneRu": "Ясеневый лес",
+   "coords": "78.4, 68.8"
+  },
+  "264023": {
+   "npcEn": "Battered Trunk",
+   "npcRu": null,
+   "zoneEn": "Duskwood",
+   "zoneRu": null,
+   "coords": "26.2, 36.2"
+  },
+  "264024": {
+   "npcEn": "Gorgrash",
+   "npcRu": "Горграш",
+   "zoneEn": "Hillsbrad Foothills",
+   "zoneRu": "Предгорья Хилсбрада",
+   "coords": "80.0, 48.2"
+  },
+  "264025": {
+   "npcEn": "Ziz Fizziks",
+   "npcRu": "Зиз Физзикс",
+   "zoneEn": "Stonetalon Mountains",
+   "zoneRu": "Когтистые горы",
+   "coords": "59.0, 62.4"
+  },
+  "264026": {
+   "npcEn": "\"Sea Wolf\" MacKinley",
+   "npcRu": "\"Морской волк\" Маккинли",
+   "zoneEn": "Stranglethorn Vale",
+   "zoneRu": "Тернистая долина",
+   "coords": "27.8, 77.0"
+  },
+  "264027": {
+   "npcEn": "\"Plucky\" Johnson",
+   "npcRu": null,
+   "zoneEn": "Thousand Needles",
+   "zoneRu": null,
+   "coords": "79.4, 75.6"
+  },
+  "264028": {
+   "npcEn": "Kixxle",
+   "npcRu": "Киккль",
+   "zoneEn": "Wetlands",
+   "zoneRu": "Болотина",
+   "coords": "50.2, 37.8"
+  },
+  "264029": {
+   "npcEn": "Alan Sneeks",
+   "npcRu": "Алан Хитр",
+   "zoneEn": "Alterac Mountains",
+   "zoneRu": "Альтеракские горы",
+   "coords": "30.4, 61.0"
+  },
+  "264030": {
+   "npcEn": "Alyce",
+   "npcRu": null,
+   "zoneEn": "Arathi Highlands",
+   "zoneRu": null,
+   "coords": "34.0, 23.2"
+  },
+  "264031": {
+   "npcEn": "Grembly",
+   "npcRu": "Грембли",
+   "zoneEn": "Ashenvale",
+   "zoneRu": "Ясеневый лес",
+   "coords": "82.2, 50.8"
+  },
+  "264032": {
+   "npcEn": "Kzixx",
+   "npcRu": "Кзикс",
+   "zoneEn": "Duskwood",
+   "zoneRu": "Сумеречный лес",
+   "coords": "81.4, 19.8"
+  },
+  "264033": {
+   "npcEn": "Gorgrash",
+   "npcRu": "Горграш",
+   "zoneEn": "Hillsbrad Foothills",
+   "zoneRu": "Предгорья Хилсбрада",
+   "coords": "80.0, 48.2"
+  },
+  "264034": {
+   "npcEn": "Ziz Fizziks",
+   "npcRu": "Зиз Физзикс",
+   "zoneEn": "Stonetalon Mountains",
+   "zoneRu": "Когтистые горы",
+   "coords": "59.0, 62.4"
+  },
+  "264035": {
+   "npcEn": "Scooty",
+   "npcRu": "Скути",
+   "zoneEn": "Stranglethorn Vale",
+   "zoneRu": "Тернистая долина",
+   "coords": "27.4, 77.4"
+  },
+  "264036": {
+   "npcEn": "Razzeric",
+   "npcRu": "Раззерик",
+   "zoneEn": "Thousand Needles",
+   "zoneRu": "Тысяча Игл",
+   "coords": "80.2, 76.0"
+  },
+  "264037": {
+   "npcEn": "Kixxle",
+   "npcRu": "Киккль",
+   "zoneEn": "Wetlands",
+   "zoneRu": "Болотина",
+   "coords": "50.2, 37.8"
+  },
+  "264038": {
+   "npcEn": "Sos'mol",
+   "npcRu": null,
+   "zoneEn": "Alterac Mountains",
+   "zoneRu": null,
+   "coords": "38.4, 61.2"
+  },
+  "264039": {
+   "npcEn": "Alyce",
+   "npcRu": null,
+   "zoneEn": "Arathi Highlands",
+   "zoneRu": null,
+   "coords": "34.0, 23.2"
+  },
+  "264040": {
+   "npcEn": "Murache",
+   "npcRu": null,
+   "zoneEn": "Ashenvale",
+   "zoneRu": null,
+   "coords": "64.6, 80.0"
+  },
+  "264041": {
+   "npcEn": "Kzixx",
+   "npcRu": "Кзикс",
+   "zoneEn": "Duskwood",
+   "zoneRu": "Сумеречный лес",
+   "coords": "81.4, 19.8"
+  },
+  "264042": {
+   "npcEn": "Kris Legace",
+   "npcRu": "Крис Легас",
+   "zoneEn": "Hillsbrad Foothills",
+   "zoneRu": "Предгорья Хилсбрада",
+   "coords": "80.0, 39.0"
+  },
+  "264043": {
+   "npcEn": "Ziz Fizziks",
+   "npcRu": "Зиз Физзикс",
+   "zoneEn": "Stonetalon Mountains",
+   "zoneRu": "Когтистые горы",
+   "coords": "59.0, 62.4"
+  },
+  "264044": {
+   "npcEn": "Narkk",
+   "npcRu": "Наркк",
+   "zoneEn": "Stranglethorn Vale",
+   "zoneRu": "Тернистая долина",
+   "coords": "28.2, 74.4"
+  },
+  "264045": {
+   "npcEn": "Goblin Pit Boss",
+   "npcRu": "Начальник гоблинского гаража",
+   "zoneEn": "Thousand Needles",
+   "zoneRu": "Тысяча Игл",
+   "coords": "79.8, 76.4"
+  },
+  "264046": {
+   "npcEn": "Kixxle",
+   "npcRu": "Киккль",
+   "zoneEn": "Wetlands",
+   "zoneRu": "Болотина",
+   "coords": "50.2, 37.8"
+  },
+  "264047": {
+   "npcEn": "Alan Sneeks",
+   "npcRu": "Алан Хитр",
+   "zoneEn": "Alterac Mountains",
+   "zoneRu": "Альтеракские горы",
+   "coords": "30.4, 61.0"
+  },
+  "264048": {
+   "npcEn": "Alyce",
+   "npcRu": null,
+   "zoneEn": "Arathi Highlands",
+   "zoneRu": null,
+   "coords": "34.0, 23.2"
+  },
+  "264049": {
+   "npcEn": "Cowardly Peon",
+   "npcRu": "Трусливый батрак",
+   "zoneEn": "Ashenvale",
+   "zoneRu": "Ясеневый лес",
+   "coords": "78.4, 68.8"
+  },
+  "264050": {
+   "npcEn": "Kzixx",
+   "npcRu": "Кзикс",
+   "zoneEn": "Duskwood",
+   "zoneRu": "Сумеречный лес",
+   "coords": "81.4, 19.8"
+  },
+  "264051": {
+   "npcEn": "Bath'rah the Windwatcher",
+   "npcRu": "Бат'ра Ветростраж",
+   "zoneEn": "Alterac Mountains",
+   "zoneRu": "Альтеракские горы",
+   "coords": "80.4, 63.0"
+  },
+  "264052": {
+   "npcEn": "Ziz Fizziks",
+   "npcRu": "Зиз Физзикс",
+   "zoneEn": "Stonetalon Mountains",
+   "zoneRu": "Когтистые горы",
+   "coords": "59.0, 62.4"
+  },
+  "264053": {
+   "npcEn": "Hekshi",
+   "npcRu": null,
+   "zoneEn": "Stranglethorn Vale",
+   "zoneRu": null,
+   "coords": "50.4, 19.2"
+  },
+  "264054": {
+   "npcEn": "Magus Tirth",
+   "npcRu": "Волхв Тирт",
+   "zoneEn": "Thousand Needles",
+   "zoneRu": "Тысяча Игл",
+   "coords": "78.2, 75.8"
+  },
+  "264055": {
+   "npcEn": "Kixxle",
+   "npcRu": "Киккль",
+   "zoneEn": "Wetlands",
+   "zoneRu": "Болотина",
+   "coords": "50.2, 37.8"
+  },
+  "264056": {
+   "npcEn": "Lotwil Veriatus",
+   "npcRu": null,
+   "zoneEn": "Badlands",
+   "zoneRu": null,
+   "coords": "25.8, 44.4"
+  },
+  "264057": {
+   "npcEn": "Centaur Pariah",
+   "npcRu": "Кентавр-пария",
+   "zoneEn": "Desolace",
+   "zoneRu": "Пустоши",
+   "coords": "43.4, 84.8"
+  },
+  "264058": {
+   "npcEn": "Mudcrush Durtfeet",
+   "npcRu": "Дробильщик Грязноног",
+   "zoneEn": "Dustwallow Marsh",
+   "zoneRu": "Пылевые топи",
+   "coords": "35.0, 38.2"
+  },
+  "264059": {
+   "npcEn": "Greta Mosshoof",
+   "npcRu": "Грета Замшелое Копыто",
+   "zoneEn": "Felwood",
+   "zoneRu": "Оскверненный лес",
+   "coords": "51.2, 82.2"
+  },
+  "264060": {
+   "npcEn": "Scout Raroul",
+   "npcRu": null,
+   "zoneEn": "Feralas",
+   "zoneRu": null,
+   "coords": "72.4, 52.4"
+  },
+  "264061": {
+   "npcEn": "Dendrite Starblaze",
+   "npcRu": "Дендрит Блеск Звезд",
+   "zoneEn": "Moonglade",
+   "zoneRu": "Лунная поляна",
+   "coords": "56.2, 30.4"
+  },
+  "264062": {
+   "npcEn": "Spek",
+   "npcRu": null,
+   "zoneEn": "Riverglades",
+   "zoneRu": null,
+   "coords": "76.8, 54.0"
+  },
+  "264063": {
+   "npcEn": "Durganon",
+   "npcRu": null,
+   "zoneEn": "Searing Gorge",
+   "zoneRu": null,
+   "coords": "41.0, 58.4"
+  },
+  "264064": {
+   "npcEn": "Mukomonji",
+   "npcRu": null,
+   "zoneEn": "Swamp of Sorrows",
+   "zoneRu": null,
+   "coords": "62.0, 52.4"
+  },
+  "264065": {
+   "npcEn": "Alchemist Pestlezugg",
+   "npcRu": "Алхимик Пестычинс",
+   "zoneEn": "Tanaris",
+   "zoneRu": "Танарис",
+   "coords": "50.8, 27.0"
+  },
+  "264066": {
+   "npcEn": "Juo",
+   "npcRu": null,
+   "zoneEn": "The Hinterlands",
+   "zoneRu": null,
+   "coords": "80.0, 55.4"
+  },
+  "264067": {
+   "npcEn": "Spark Nilminer",
+   "npcRu": null,
+   "zoneEn": "Un'Goro Crater",
+   "zoneRu": null,
+   "coords": "43.4, 7.4"
+  },
+  "264068": {
+   "npcEn": "Furious Shadowforge Digger",
+   "npcRu": null,
+   "zoneEn": "Badlands",
+   "zoneRu": null,
+   "coords": "44.4, 11.4"
+  },
+  "264069": {
+   "npcEn": "Bibbly F'utzbuckle",
+   "npcRu": "Биббли Скобкофуз",
+   "zoneEn": "Desolace",
+   "zoneRu": "Пустоши",
+   "coords": "62.2, 38.8"
+  },
+  "264070": {
+   "npcEn": "Ugbert",
+   "npcRu": "Угберт",
+   "zoneEn": "Dustwallow Marsh",
+   "zoneRu": "Пылевые топи",
+   "coords": "40.8, 28.0"
+  },
+  "264071": {
+   "npcEn": "Taronn Redfeather",
+   "npcRu": "Тарун Красное Перо",
+   "zoneEn": "Felwood",
+   "zoneRu": "Оскверненный лес",
+   "coords": "50.8, 81.6"
+  },
+  "264072": {
+   "npcEn": "Scout Raroul",
+   "npcRu": null,
+   "zoneEn": "Feralas",
+   "zoneRu": null,
+   "coords": "72.4, 52.4"
+  },
+  "264073": {
+   "npcEn": "Meliri",
+   "npcRu": "Мелири",
+   "zoneEn": "Moonglade",
+   "zoneRu": "Лунная поляна",
+   "coords": "51.2, 42.2"
+  },
+  "264074": {
+   "npcEn": "Spek",
+   "npcRu": null,
+   "zoneEn": "Riverglades",
+   "zoneRu": null,
+   "coords": "76.8, 54.0"
+  },
+  "264075": {
+   "npcEn": "Master Smith Burninate",
+   "npcRu": "Мастер-кузнец Гориврат",
+   "zoneEn": "Searing Gorge",
+   "zoneRu": "Тлеющее ущелье",
+   "coords": "38.4, 28.4"
+  },
+  "264076": {
+   "npcEn": "Mukomonji",
+   "npcRu": null,
+   "zoneEn": "Swamp of Sorrows",
+   "zoneRu": null,
+   "coords": "62.0, 52.4"
+  },
+  "264077": {
+   "npcEn": "Spigot Operator Luglunket",
+   "npcRu": "Оператор крана Тормозиллер",
+   "zoneEn": "Tanaris",
+   "zoneRu": "Танарис",
+   "coords": "52.4, 28.4"
+  },
+  "264078": {
+   "npcEn": "Gilveradin Sunchaser",
+   "npcRu": "Гилверадин Ловчий Солнца",
+   "zoneEn": "The Hinterlands",
+   "zoneRu": "Внутренние земли",
+   "coords": "26.6, 48.4"
+  },
+  "264079": {
+   "npcEn": "Torwa Pathfinder",
+   "npcRu": null,
+   "zoneEn": "Un'Goro Crater",
+   "zoneRu": null,
+   "coords": "71.4, 76.0"
+  },
+  "264080": {
+   "npcEn": "Garyanne Fleezlebop",
+   "npcRu": null,
+   "zoneEn": "Badlands",
+   "zoneRu": null,
+   "coords": "67.4, 51.4"
+  },
+  "264081": {
+   "npcEn": "Bibbly F'utzbuckle",
+   "npcRu": "Биббли Скобкофуз",
+   "zoneEn": "Desolace",
+   "zoneRu": "Пустоши",
+   "coords": "62.2, 38.8"
+  },
+  "264082": {
+   "npcEn": "The Ravenous",
+   "npcRu": null,
+   "zoneEn": "Dustwallow Marsh",
+   "zoneRu": null,
+   "coords": "54.0, 56.4"
+  },
+  "264083": {
+   "npcEn": "Jessir Moonbow",
+   "npcRu": "Джессира Лунная Радуга",
+   "zoneEn": "Felwood",
+   "zoneRu": "Оскверненный лес",
+   "coords": "51.2, 82.0"
+  },
+  "264084": {
+   "npcEn": "Scout Raroul",
+   "npcRu": null,
+   "zoneEn": "Feralas",
+   "zoneRu": null,
+   "coords": "72.4, 52.4"
+  },
+  "264085": {
+   "npcEn": "Narianna",
+   "npcRu": "Нарианна",
+   "zoneEn": "Moonglade",
+   "zoneRu": "Лунная поляна",
+   "coords": "53.2, 42.6"
+  },
+  "264086": {
+   "npcEn": "Spek",
+   "npcRu": null,
+   "zoneEn": "Riverglades",
+   "zoneRu": null,
+   "coords": "76.8, 54.0"
+  },
+  "264087": {
+   "npcEn": "Durganon",
+   "npcRu": null,
+   "zoneEn": "Searing Gorge",
+   "zoneRu": null,
+   "coords": "41.0, 58.4"
+  },
+  "264088": {
+   "npcEn": "Bullets Bigblast",
+   "npcRu": null,
+   "zoneEn": "Swamp of Sorrows",
+   "zoneRu": null,
+   "coords": "69.8, 41.6"
+  },
+  "264089": {
+   "npcEn": "Jhordy Lapforge",
+   "npcRu": "Джорди Пепелатс",
+   "zoneEn": "Tanaris",
+   "zoneRu": "Танарис",
+   "coords": "52.2, 26.8"
+  },
+  "264090": {
+   "npcEn": "Rhapsody Shindigger",
+   "npcRu": "Рапсод Землекоп",
+   "zoneEn": "The Hinterlands",
+   "zoneRu": "Внутренние земли",
+   "coords": "26.8, 48.4"
+  },
+  "264091": {
+   "npcEn": "Gibbert",
+   "npcRu": null,
+   "zoneEn": "Un'Goro Crater",
+   "zoneRu": null,
+   "coords": "44.0, 7.2"
+  },
+  "264092": {
+   "npcEn": "Garek",
+   "npcRu": null,
+   "zoneEn": "Badlands",
+   "zoneRu": null,
+   "coords": "61.8, 54.2"
+  },
+  "264093": {
+   "npcEn": "Azore Aldamort",
+   "npcRu": "Азор Альдаморт",
+   "zoneEn": "Desolace",
+   "zoneRu": "Пустоши",
+   "coords": "38.8, 27.2"
+  },
+  "264094": {
+   "npcEn": "The Ravenous",
+   "npcRu": null,
+   "zoneEn": "Dustwallow Marsh",
+   "zoneRu": null,
+   "coords": "54.0, 56.4"
+  },
+  "264095": {
+   "npcEn": "Ivy Leafrunner",
+   "npcRu": "Иви Росистая Листва",
+   "zoneEn": "Felwood",
+   "zoneRu": "Оскверненный лес",
+   "coords": "50.8, 81.6"
+  },
+  "264096": {
+   "npcEn": "Scout Raroul",
+   "npcRu": null,
+   "zoneEn": "Feralas",
+   "zoneRu": null,
+   "coords": "72.4, 52.4"
+  },
+  "264097": {
+   "npcEn": "Narianna",
+   "npcRu": "Нарианна",
+   "zoneEn": "Moonglade",
+   "zoneRu": "Лунная поляна",
+   "coords": "53.2, 42.6"
+  },
+  "264098": {
+   "npcEn": "Spek",
+   "npcRu": null,
+   "zoneEn": "Riverglades",
+   "zoneRu": null,
+   "coords": "76.8, 54.0"
+  },
+  "264099": {
+   "npcEn": "Evonice Sootsmoker",
+   "npcRu": "Эвонис Сажекурка",
+   "zoneEn": "Searing Gorge",
+   "zoneRu": "Тлеющее ущелье",
+   "coords": "38.0, 27.4"
+  },
+  "264100": {
+   "npcEn": "Mukomonji",
+   "npcRu": null,
+   "zoneEn": "Swamp of Sorrows",
+   "zoneRu": null,
+   "coords": "62.0, 52.4"
+  },
+  "264101": {
+   "npcEn": "Yeh'kinya",
+   "npcRu": "Йе'кинья",
+   "zoneEn": "Tanaris",
+   "zoneRu": "Танарис",
+   "coords": "66.8, 22.4"
+  },
+  "264102": {
+   "npcEn": "Juo",
+   "npcRu": null,
+   "zoneEn": "The Hinterlands",
+   "zoneRu": null,
+   "coords": "80.0, 55.4"
+  },
+  "264103": {
+   "npcEn": "Nergal",
+   "npcRu": null,
+   "zoneEn": "Un'Goro Crater",
+   "zoneRu": null,
+   "coords": "43.2, 7.8"
+  },
+  "264104": {
+   "npcEn": "Rigglefuzz",
+   "npcRu": null,
+   "zoneEn": "Badlands",
+   "zoneRu": null,
+   "coords": "42.4, 52.4"
+  },
+  "264105": {
+   "npcEn": "Willow",
+   "npcRu": "Ива",
+   "zoneEn": "Desolace",
+   "zoneRu": "Пустоши",
+   "coords": "62.0, 39.4"
+  },
+  "264106": {
+   "npcEn": "Tabetha",
+   "npcRu": "Табета",
+   "zoneEn": "Dustwallow Marsh",
+   "zoneRu": "Пылевые топи",
+   "coords": "46.0, 57.0"
+  },
+  "264107": {
+   "npcEn": "Eridan Bluewind",
+   "npcRu": "Эридана Грусть Ветра",
+   "zoneEn": "Felwood",
+   "zoneRu": "Оскверненный лес",
+   "coords": "51.2, 81.4"
+  },
+  "264108": {
+   "npcEn": "Impsy",
+   "npcRu": "Бесенок",
+   "zoneEn": "Felwood",
+   "zoneRu": "Оскверненный лес",
+   "coords": "41.4, 44.8"
+  },
+  "264109": {
+   "npcEn": "Mylentha Riverbend",
+   "npcRu": "Милента Излучина Реки",
+   "zoneEn": "Moonglade",
+   "zoneRu": "Лунная поляна",
+   "coords": "51.8, 32.8"
+  },
+  "264110": {
+   "npcEn": "Spek",
+   "npcRu": null,
+   "zoneEn": "Riverglades",
+   "zoneRu": null,
+   "coords": "76.8, 54.0"
+  },
+  "264111": {
+   "npcEn": "Lookout Captain Lolo Longstriker",
+   "npcRu": "Капитан дозорных Лоло Долгобой",
+   "zoneEn": "Searing Gorge",
+   "zoneRu": "Тлеющее ущелье",
+   "coords": "37.4, 26.6"
+  },
+  "264112": {
+   "npcEn": "Bullets Bigblast",
+   "npcRu": null,
+   "zoneEn": "Swamp of Sorrows",
+   "zoneRu": null,
+   "coords": "69.8, 41.6"
+  },
+  "264113": {
+   "npcEn": "Vizzklick",
+   "npcRu": "Визглик",
+   "zoneEn": "Tanaris",
+   "zoneRu": "Танарис",
+   "coords": "51.0, 27.4"
+  },
+  "264114": {
+   "npcEn": "Atal'ai Exile",
+   "npcRu": "Изгнанник племени Атал'ай",
+   "zoneEn": "The Hinterlands",
+   "zoneRu": "Внутренние земли",
+   "coords": "33.6, 75.2"
+  },
+  "264115": {
+   "npcEn": "Petra Grossen",
+   "npcRu": null,
+   "zoneEn": "Un'Goro Crater",
+   "zoneRu": null,
+   "coords": "43.2, 7.3"
+  },
+  "264117": {
+   "npcEn": "Kum'isha the Collector",
+   "npcRu": "Кум'иша Коллекционер",
+   "zoneEn": "Blasted Lands",
+   "zoneRu": "Выжженные земли",
+   "coords": "51.8, 35.4"
+  },
+  "264118": {
+   "npcEn": "Gorzeeki Wildeyes",
+   "npcRu": "Горзиеки Дикоглаз",
+   "zoneEn": "Burning Steppes",
+   "zoneRu": "Пылающие степи",
+   "coords": "12.4, 31.4"
+  },
+  "264119": {
+   "npcEn": "Hastings",
+   "npcRu": null,
+   "zoneEn": "Deadwind Pass",
+   "zoneRu": null,
+   "coords": "47.0, 75.2"
+  },
+  "264120": {
+   "npcEn": "Adon",
+   "npcRu": "Адон",
+   "zoneEn": "Eastern Plaguelands",
+   "zoneRu": "Восточные Чумные земли",
+   "coords": "50.8, 11.4"
+  },
+  "264122": {
+   "npcEn": "Jarund Stoutstrider",
+   "npcRu": null,
+   "zoneEn": "Silithus",
+   "zoneRu": null,
+   "coords": "82.0, 18.0"
+  },
+  "264123": {
+   "npcEn": "Kirala Fairgrass",
+   "npcRu": null,
+   "zoneEn": "Western Plaguelands",
+   "zoneRu": null,
+   "coords": "59.4, 53.0"
+  },
+  "264124": {
+   "npcEn": "Bor'dorc",
+   "npcRu": null,
+   "zoneEn": "Winterspring",
+   "zoneRu": null,
+   "coords": "64.8, 33.2"
+  },
+  "264125": {
+   "npcEn": "Rayan Dawnrisen",
+   "npcRu": "Райан Жаворонок",
+   "zoneEn": "Azshara",
+   "zoneRu": "Азшара",
+   "coords": "30.0, 40.2"
+  },
+  "264126": {
+   "npcEn": "Kum'isha the Collector",
+   "npcRu": "Кум'иша Коллекционер",
+   "zoneEn": "Blasted Lands",
+   "zoneRu": "Выжженные земли",
+   "coords": "51.8, 35.4"
+  },
+  "264127": {
+   "npcEn": "Ugkragg",
+   "npcRu": null,
+   "zoneEn": "Burning Steppes",
+   "zoneRu": null,
+   "coords": "38.2, 35.4"
+  },
+  "264128": {
+   "npcEn": "Calliard",
+   "npcRu": null,
+   "zoneEn": "Deadwind Pass",
+   "zoneRu": null,
+   "coords": "48.2, 68.4"
+  },
+  "264133": {
+   "npcEn": "Xizzer Fizzbolt",
+   "npcRu": "Ксиззер Шумоболт",
+   "zoneEn": "Winterspring",
+   "zoneRu": "Зимние Ключи",
+   "coords": "60.8, 38.4"
+  },
+  "264134": {
+   "npcEn": "Rayan Dawnrisen",
+   "npcRu": "Райан Жаворонок",
+   "zoneEn": "Azshara",
+   "zoneRu": "Азшара",
+   "coords": "30.0, 40.2"
+  },
+  "264135": {
+   "npcEn": "Kum'isha the Collector",
+   "npcRu": "Кум'иша Коллекционер",
+   "zoneEn": "Blasted Lands",
+   "zoneRu": "Выжженные земли",
+   "coords": "51.8, 35.4"
+  },
+  "264136": {
+   "npcEn": "Ugkragg",
+   "npcRu": null,
+   "zoneEn": "Burning Steppes",
+   "zoneRu": null,
+   "coords": "38.2, 35.4"
+  },
+  "264137": {
+   "npcEn": "Hastings",
+   "npcRu": null,
+   "zoneEn": "Deadwind Pass",
+   "zoneRu": null,
+   "coords": "47.0, 75.2"
+  },
+  "264138": {
+   "npcEn": "Caretaker Alen",
+   "npcRu": "Управляющий Ален",
+   "zoneEn": "Eastern Plaguelands",
+   "zoneRu": "Восточные Чумные земли",
+   "coords": "69.8, 53.6"
+  },
+  "264139": {
+   "npcEn": "Kaylaena Springwhisper",
+   "npcRu": null,
+   "zoneEn": "Mount Hyjal",
+   "zoneRu": null,
+   "coords": "59.9, 62.7"
+  },
+  "264140": {
+   "npcEn": "Khur Hornstriker",
+   "npcRu": null,
+   "zoneEn": "Silithus",
+   "zoneRu": null,
+   "coords": "48.8, 37.0"
+  },
+  "264141": {
+   "npcEn": "Suspicious Adventurer",
+   "npcRu": null,
+   "zoneEn": "Western Plaguelands",
+   "zoneRu": null,
+   "coords": "65.4, 76.0"
+  },
+  "264146": {
+   "npcEn": "Hastings",
+   "npcRu": null,
+   "zoneEn": "Deadwind Pass",
+   "zoneRu": null,
+   "coords": "47.0, 75.2"
+  },
+  "264147": {
+   "npcEn": "Quartermaster Miranda Breechlock",
+   "npcRu": "Интендант Миранда Бричлок",
+   "zoneEn": "Eastern Plaguelands",
+   "zoneRu": "Восточные Чумные земли",
+   "coords": "71.6, 50.2"
+  },
+  "264148": {
+   "npcEn": "Earthcaller Franzahl",
+   "npcRu": "Заклинатель земли Франзал",
+   "zoneEn": "Winterspring",
+   "zoneRu": "Зимние Ключи",
+   "coords": "53.8, 90.2"
+  },
+  "264150": {
+   "npcEn": "Fallen Adventurer",
+   "npcRu": null,
+   "zoneEn": "Western Plaguelands",
+   "zoneRu": null,
+   "coords": "38.0, 72.4"
+  },
+  "264151": {
+   "npcEn": "Blixxrak",
+   "npcRu": "Близзрак",
+   "zoneEn": "Winterspring",
+   "zoneRu": "Зимние Ключи",
+   "coords": "61.6, 37.8"
+  },
+  "264152": {
+   "npcEn": "Joy Ar'nareth",
+   "npcRu": "Джой Ар'нарет",
+   "zoneEn": "Azshara",
+   "zoneRu": "Азшара",
+   "coords": "30.0, 40.2"
+  },
+  "264153": {
+   "npcEn": "Kum'isha the Collector",
+   "npcRu": "Кум'иша Коллекционер",
+   "zoneEn": "Blasted Lands",
+   "zoneRu": "Выжженные земли",
+   "coords": "51.8, 35.4"
+  },
+  "264154": {
+   "npcEn": "Gorzeeki Wildeyes",
+   "npcRu": "Горзиеки Дикоглаз",
+   "zoneEn": "Burning Steppes",
+   "zoneRu": "Пылающие степи",
+   "coords": "12.4, 31.4"
+  },
+  "264155": {
+   "npcEn": "Hastings",
+   "npcRu": null,
+   "zoneEn": "Deadwind Pass",
+   "zoneRu": null,
+   "coords": "47.0, 75.2"
+  },
+  "264156": {
+   "npcEn": "Egan",
+   "npcRu": "Эган",
+   "zoneEn": "Eastern Plaguelands",
+   "zoneRu": "Восточные Чумные земли",
+   "coords": "11.4, 26.4"
+  },
+  "264158": {
+   "npcEn": "Hermit Ortell",
+   "npcRu": null,
+   "zoneEn": "Silithus",
+   "zoneRu": null,
+   "coords": "67.0, 69.6"
+  },
+  "264159": {
+   "npcEn": "An Old Tombstone",
+   "npcRu": null,
+   "zoneEn": "Western Plaguelands",
+   "zoneRu": null,
+   "coords": "49.8, 77.6"
+  },
+  "264160": {
+   "npcEn": "Zelizax",
+   "npcRu": null,
+   "zoneEn": "Winterspring",
+   "zoneRu": null,
+   "coords": "57.6, 88.2"
+  }
+ }
+}

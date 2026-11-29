@@ -1,0 +1,636 @@
+{
+  "boundaries": [
+    {
+      "firstItem": 264011,
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    {
+      "firstItem": 264056,
+      "rep": 125,
+      "tier": "expert"
+    },
+    {
+      "firstItem": 264116,
+      "rep": 200,
+      "tier": "artisan"
+    }
+  ],
+  "counts": {
+    "artisan": 45,
+    "expert": 60,
+    "journeyman": 45
+  },
+  "generated": "2026-11-30",
+  "map": {
+    "264011": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264012": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264013": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264014": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264015": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264016": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264017": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264018": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264019": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264020": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264021": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264022": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264023": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264024": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264025": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264026": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264027": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264028": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264029": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264030": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264031": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264032": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264033": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264034": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264035": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264036": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264037": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264038": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264039": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264040": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264041": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264042": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264043": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264044": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264045": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264046": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264047": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264048": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264049": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264050": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264051": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264052": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264053": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264054": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264055": {
+      "rep": 75,
+      "tier": "journeyman"
+    },
+    "264056": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264057": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264058": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264059": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264060": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264061": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264062": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264063": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264064": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264065": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264066": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264067": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264068": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264069": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264070": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264071": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264072": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264073": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264074": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264075": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264076": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264077": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264078": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264079": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264080": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264081": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264082": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264083": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264084": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264085": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264086": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264087": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264088": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264089": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264090": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264091": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264092": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264093": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264094": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264095": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264096": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264097": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264098": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264099": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264100": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264101": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264102": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264103": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264104": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264105": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264106": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264107": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264108": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264109": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264110": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264111": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264112": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264113": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264114": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264115": {
+      "rep": 125,
+      "tier": "expert"
+    },
+    "264116": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264117": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264118": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264119": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264120": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264121": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264122": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264123": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264124": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264125": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264126": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264127": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264128": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264129": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264130": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264131": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264132": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264133": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264134": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264135": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264136": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264137": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264138": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264139": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264140": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264141": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264142": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264143": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264144": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264145": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264146": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264147": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264148": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264149": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264150": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264151": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264152": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264153": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264154": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264155": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264156": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264157": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264158": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264159": {
+      "rep": 200,
+      "tier": "artisan"
+    },
+    "264160": {
+      "rep": 200,
+      "tier": "artisan"
+    }
+  },
+  "source": {
+    "reputation": "https://legacyofwarcraft.com/db/forever/quest/<id>.html",
+    "tier": "https://nether.wowhead.com/forever/tooltip/item/<id>"
+  },
+  "tierOrder": [
+    "journeyman",
+    "expert",
+    "artisan"
+  ]
+}

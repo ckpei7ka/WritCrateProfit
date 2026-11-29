@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: WritCrateProfit
+## Notes: Compares the auction price of every Craftsman's Writ with the item it asks for, and prices every Waylaid Crate fill bundle so the cheapest one stands out. Shows each writ's rank (Journeyman, Expert, Artisan) and the Supply reputation it pays, its turn-in place, and tracks the daily writ quests. A calculator plans the shortest turn-in route, the cheapest set of writs for a reputation goal, or the fewest writs for the same goal. Search by name or by a Shift-clicked item from chat, bags or tooltips, sort every column, filter writs by profession, rank and quest state and crates by their own state.
+## Author: ckpei7ka
+## Version: 0.0.1
+## SavedVariables: WRITCRATEPROFIT_DB
+## X-Website: https://github.com/ckpei7ka/WritCrateProfit
+
+Core.lua
+Util.lua
+Localization.lua
+Data.lua
+Quests.lua
+Price.lua
+Model.lua
+Calc.lua
+UI.lua
+Config.lua
+Broker.lua
